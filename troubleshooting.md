@@ -1,7 +1,7 @@
 # PoshBuddy Wiki: Troubleshooting Procedures
 
 > **Updated**: 2026-04-29
-> **Version**: v0.4.5
+> **Version**: v0.5.0
 > **Read Time**: 5 min
 
 PoshBuddy categorizes issues into deterministic symptoms. If your issue persists after following these directives, consult the system logs.
