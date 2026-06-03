@@ -13,16 +13,15 @@ PoshBuddy orchestrates PowerShell environments. Follow these procedures for syst
 7. Execute `poshbuddy`, select a theme, and press `[ENTER]`.
 8. The system executes a 4-stage pipeline: theme download, integrity verification, profile backup, and theme application.
 
-## Multi-Disk Profiles
+## Multi-Shell Profiles
 
-PoshBuddy queries the active shell to locate PowerShell profiles, supporting relocated "Documents" folders.
+PoshBuddy automatically detects active shell profile configurations on Windows, Linux, and macOS:
+- **Bash**: `~/.bashrc` (injects custom `eval` hook)
+- **Zsh**: `~/.zshrc` (injects custom `eval` hook)
+- **Fish**: `~/.config/fish/config.fish` (injects custom `source` pipe hook)
+- **PowerShell**: `Microsoft.PowerShell_profile.ps1` (supports both Windows PowerShell 5.1 and cross-platform PowerShell 7)
 
-```powershell
-PS> Write-Host -NoNewline $PROFILE
-# Example: D:\Documents\PowerShell\Microsoft.PowerShell_profile.ps1
-```
-
-The tool applies themes to both PowerShell 5.1 and 7 profiles when detected.
+The application utilizes marker-based configuration blocks to write shell-appropriate Oh My Posh initialization lines safely, preventing cross-shell profile contamination.
 
 ## Theme Discovery
 

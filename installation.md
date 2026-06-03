@@ -1,7 +1,7 @@
 # PoshBuddy Wiki: Prerequisites & Setup
 
-> **Updated**: 2026-04-29
-> **Version**: v0.4.5
+> **Updated**: 2026-06-03
+> **Version**: v0.5.0
 > **Read Time**: 4 min  
 
 PoshBuddy exists as a standalone binary but requires specific external dependencies to reach the "Golden Standard" terminal experience.
@@ -15,7 +15,7 @@ PoshBuddy exists as a standalone binary but requires specific external dependenc
 
 PoshBuddy executes validation checks for these at startup:
 - **Connectivity**: A pre-flight internet check guaranteed to prevent UI hangs during remote operations.
-- **Oh My Posh**: The core engine. If missing, PoshBuddy initiates a 1-click install via `winget` with transparent log streaming.
+- **Oh My Posh**: The core engine. If missing, PoshBuddy initiates a 1-click install via `winget` on Windows, or via `brew` on Linux/macOS. If Homebrew is absent on Linux, it downloads and executes the official bash installation script safely into `~/.local/bin`.
 - **Nerd Fonts**: Essential for icon rendering and prompt integrity.
 
 ## Setup Verification

@@ -1,19 +1,19 @@
 # PoshBuddy Wiki: Dashboard
 
-> **Updated**: 2026-04-29
-> **Version**: v0.4.5
+> **Updated**: 2026-06-03
+> **Version**: v0.5.0
 > **Read Time**: 5 min
 
-PoshBuddy is a cross-platform TUI (Terminal User Interface) written in Rust, specifically designed to eliminate the friction of managing **Oh My Posh** themes and Nerd Fonts on Windows and PowerShell environments.
+PoshBuddy is a cross-platform TUI (Terminal User Interface) written in Rust, specifically designed to eliminate the friction of managing **Oh My Posh** themes and Nerd Fonts on Windows, Linux, and macOS. It supports PowerShell, Bash, Zsh, and Fish shells.
 
 ## Problem Statement
 
-Customizing a PowerShell prompt typically involves manual JSON editing, multiple shell profile syncs (`$PROFILE`), and external font installations. PoshBuddy automates this entire lifecycle from a single, unified interface.
+Customizing a prompt typically involves manual JSON editing, multiple shell profile syncs, and external font installations. PoshBuddy automates this entire lifecycle from a single, unified interface.
 
 | Feature | PoshBuddy TUI | Manual JSON | PowerShell Scripts |
 | :--- | :--- | :--- | :--- |
 | **Preview** | Real-time ANSI Render | None | Static/Broken |
-| **Profile Sync** | Automatic (5.1 & 7) | Manual | Hardcoded |
+| **Profile Sync** | Automatic (PS, Bash, Zsh, Fish) | Manual | Hardcoded |
 | **Font Manager** | Integrated | External | None |
 | **Robustness** | 10s Timeouts/Connectivity | Eternal Hang | Unpredictable |
 
